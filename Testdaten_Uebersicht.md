@@ -27,6 +27,8 @@ Dieses Dokument beschreibt die Testdaten in [Setup.gs](./Setup.gs) sowie die dre
 
 ## 2. Drei erfundene Bewerberprofile („Vom Profil ins Sheet“)
 
+> **Annahme:** Daten für die neu erstellten Spalten, die aus den jeweiligen Bewerberprofilen nicht direkt ersichtlich sind (z. B. verfügbare Stunden pro Woche, Sperrzeiträume oder Mobilität), wurden für die Testdaten eigenständig ergänzt. Es wird angenommen, dass diese Informationen in realen Bewerbungs- bzw. Kennenlerngesprächen ebenfalls ersichtlich werden und/oder später durch den Vorstand oder das Mitglied selbst im Sheet nachgetragen werden können.
+
 ### Profil 1: Sofia Klein (Anwärterin)
 | Feld | Angabe | Quelle |
 | :--- | :--- | :--- |
