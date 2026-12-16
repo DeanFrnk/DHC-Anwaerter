@@ -70,6 +70,7 @@ Alle verbleibenden Mitglieder starten bei **0 Punkten**:
 
 - `Projektbereitschaft` (Freitext) fließt mit 0 Punkten ein und dient nur als Zusatzinfo.
 - Vollständige Formel und Rechenbeispiel liegen in der [README.md](./README.md#punkteschema).
+- Maximale Obergrenze für gleichzeitig laufende Projekte bei 3
 
 ---
 
@@ -107,6 +108,11 @@ Alle verbleibenden Mitglieder starten bei **0 Punkten**:
 
 - Code und Übernahme-Anleitung liegen im GitHub-Repo: https://github.com/DeanFrnk/DHC-Anwaerter
 
+
+### Getroffene Annahmen (Aufgabe 3)
+
+- In den Spalten des alten Bewerbeprofils, wo keine Infos zu den neuen Spalten vorlagen wurden zum einen passende zum anderen beliebige Angaben ergänzt
+
 ---
 
 ## Aufgabe 4: Grenzen
@@ -122,16 +128,16 @@ Das Zugriffsrecht auf das Hauptsheet bleibt strikt beim Vorstand und dem Ressort
 
 ### 3. Was der Vorstand nach dem Vorschlag selbst prüfen muss
 
-| Prüfbereich                       | Leitfrage für den Vorstand                                                                | Worauf konkret im Sheet achten?                                                                                                                      | Status |
-| :--------------------------------- | :----------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------- | :-----: |
-| 1. Daten-Aktualität               | Sind die Angaben der Top-Vorschläge überhaupt noch aktuell?                              | Hinweis „Daten unbestätigt“ oder „älter als 90 Tage“ in der Spalte `Begründung & Hinweise` – falls ja, zuerst kurz nachfragen              | `[ ]` |
-| 2. Realistische Zeit & Sperrzeiten | Reicht die freie Zeit in genau diesen Projekt-Wochen wirklich aus?                         | Spalte `Stunden/Woche` mit dem Bedarf abgleichen und mündlich bestätigen, dass keine neuen Klausuren oder Urlaube dazugekommen sind              | `[ ]` |
-| 3. Motivation & Prioritäten       | Hat die Person wirklich Lust auf dieses Projekt (oder hat sie gerade andere Prioritäten)? | Freitext in der Spalte `Projektbereitschaft` lesen (z. B. „nur im Notfall“ vs. „aktiv auf Projektsuche“)                                       | `[ ]` |
-| 4. Team-Mix & Erfahrung            | Ist das Team ausgewogen besetzt (nicht nur unerfahrene Leute)?                             | Spalte `Status` prüfen: Bei reinen Anwärter-Vorschlägen idealerweise ein erfahrenes Mitglied für Projektleitung oder Kundenkontakt dazunehmen  | `[ ]` |
-| 5. Auslastung & Fairness           | Wird niemand überlastet oder dauerhaft übergangen?                                       | Spalte `Laufende Projekte`: Personen mit 2 Projekten nur nach expliziter Rücksprache einplanen; freie Mitglieder mit 0 Projekten gezielt fördern | `[ ]` |
-| 6. Fachliche Lücken               | Werden alle wichtigen Fähigkeiten durch das gesamte Team abgedeckt?                       | Spalte `Fehlende Fähigkeiten` vergleichen: Fehlt ein Skill bei Person A, bringt Person B ihn mit? Falls nein → Lernbedarf einplanen              | `[ ]` |
-| 7. Engpass-Entscheidung            | Falls Zeile 2 einen Engpass meldet: Wie gehen wir damit um?                                | Bewusst entscheiden: Projektstart verschieben, Umfang reduzieren, erfahrene Leute mit 2 Projekten anfragen oder absagen                              | `[ ]` |
-| 8. Verbindliche Zusage             | Haben alle ausgewählten Personen dem Einsatz direkt zugestimmt?                           | Kurze Rückmeldung per WhatsApp/Call einholen, danach erst den Kunden informieren – und im Sheet `Anzahl laufende Projekte` um `+1` erhöhen    | `[ ]` |
+| Prüfbereich                       | Leitfrage für den Vorstand                                                                | Worauf konkret im Sheet achten?                                                                                                                      |
+| :--------------------------------- | :----------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. Daten-Aktualität               | Sind die Angaben der Top-Vorschläge überhaupt noch aktuell?                              | Hinweis „Daten unbestätigt“ oder „älter als 90 Tage“ in der Spalte `Begründung & Hinweise` – falls ja, zuerst kurz nachfragen              |
+| 2. Realistische Zeit & Sperrzeiten | Reicht die freie Zeit in genau diesen Projekt-Wochen wirklich aus?                         | Spalte `Stunden/Woche` mit dem Bedarf abgleichen und mündlich bestätigen, dass keine neuen Klausuren oder Urlaube dazugekommen sind              |
+| 3. Motivation & Prioritäten       | Hat die Person wirklich Lust auf dieses Projekt (oder hat sie gerade andere Prioritäten)? | Freitext in der Spalte `Projektbereitschaft` lesen (z. B. „nur im Notfall“ vs. „aktiv auf Projektsuche“)                                       |
+| 4. Team-Mix & Erfahrung            | Ist das Team ausgewogen besetzt (nicht nur unerfahrene Leute)?                             | Spalte `Status` prüfen: Bei reinen Anwärter-Vorschlägen idealerweise ein erfahrenes Mitglied für Projektleitung oder Kundenkontakt dazunehmen  |
+| 5. Auslastung & Fairness           | Wird niemand überlastet oder dauerhaft übergangen?                                       | Spalte `Laufende Projekte`: Personen mit 2 Projekten nur nach expliziter Rücksprache einplanen; freie Mitglieder mit 0 Projekten gezielt fördern |
+| 6. Fachliche Lücken               | Werden alle wichtigen Fähigkeiten durch das gesamte Team abgedeckt?                       | Spalte `Fehlende Fähigkeiten` vergleichen: Fehlt ein Skill bei Person A, bringt Person B ihn mit? Falls nein → Lernbedarf einplanen              |
+| 7. Engpass-Entscheidung            | Falls Zeile 2 einen Engpass meldet: Wie gehen wir damit um?                                | Bewusst entscheiden: Projektstart verschieben, Umfang reduzieren, erfahrene Leute mit 2 Projekten anfragen oder absagen                              |
+| 8. Verbindliche Zusage             | Haben alle ausgewählten Personen dem Einsatz direkt zugestimmt?                           | Kurze Rückmeldung per WhatsApp/Call einholen, danach erst den Kunden informieren – und im Sheet `Anzahl laufende Projekte` um `+1` erhöhen    |
 
 ---
 

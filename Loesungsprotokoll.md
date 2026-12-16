@@ -6,13 +6,13 @@ Dieses Dokument protokolliert fortlaufend meine Schritte zur Lösung der Anwärt
 
 ## Übersicht
 
-| Aufgabe                                            | Status   | Genutzte Tools                           | Letzte Änderung |
-| :------------------------------------------------- | :------- | :--------------------------------------- | :--------------- |
-| Setup & Struktur                                   | Erledigt | Antigravity                              | 12.12.2026       |
-| Aufgabe 1: Was wir über Mitglieder wissen müssen | Erledigt | Gemini App (Brainstorming)               | 14.12.2026       |
-| Aufgabe 2: Die Regeln für den Vorschlag           | Erledigt | Gemini App (Brainstorming)               | 14.12.2026       |
+| Aufgabe                                            | Status   | Genutzte Tools                                        | Letzte Änderung |
+| :------------------------------------------------- | :------- | :---------------------------------------------------- | :--------------- |
+| Setup & Struktur                                   | Erledigt | Antigravity                                           | 12.12.2026       |
+| Aufgabe 1: Was wir über Mitglieder wissen müssen | Erledigt | Gemini App (Brainstorming)                            | 14.12.2026       |
+| Aufgabe 2: Die Regeln für den Vorschlag           | Erledigt | Gemini App (Brainstorming)                            | 14.12.2026       |
 | Aufgabe 3: Das Werkzeug bauen                      | Erledigt | Antigravity, Claude Code, Google Sheets / Apps Script | 16.12.2026       |
-| Aufgabe 4: Grenzen                                 | Erledigt | Gemini App (Brainstorming)               | 16.12.2026       |
+| Aufgabe 4: Grenzen                                 | Erledigt | Gemini App (Brainstorming)                            | 16.12.2026       |
 
 ---
 
@@ -23,7 +23,6 @@ Dieses Dokument protokolliert fortlaufend meine Schritte zur Lösung der Anwärt
 - **Aufgabe:** Vorbereitung gemäß „So arbeitest du“ (KI-Tools & Format)
 - **Genutztes Tool:** Antigravity (Gemini 4 Hydrogen)
 - **Wofür genutzt:** Auslesen von `Anwärteraufgabe.pdf` (Aufgabenstellung, nicht im Repo enthalten), Erstellen dieses Lösungsprotokolls (`Loesungsprotokoll.md`) sowie der Struktur für das Abgabedokument (`Abgabe_Projektbesetzung.md`).
-- **Was ich am Ergebnis geändert habe:** *(Hier eigene Anpassungen an Struktur oder Dateinamen festhalten, falls vorgenommen.)*
 
 ---
 
